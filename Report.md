@@ -1,6 +1,6 @@
 ## Senior Design EC463
 ### Hardware Mini-Project Report
-<For Report with Figures Please read Miniproject Report.pdf on the github repo>
+For Report with Figures Please read Miniproject Report.pdf on the github repo
 
 This project required us to configure a raspberry pi, install the OpenCV library and write an algorithm that could take video recordings of roads and count the amount of cars passing by.
 
